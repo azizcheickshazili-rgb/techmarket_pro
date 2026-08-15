@@ -31,7 +31,9 @@ jobs:
         continue-on-error: true
 
       - name: Analyze project source
-        run: flutter analyze
+        # --no-fatal-infos : les suggestions de style (ex. "utilise const")
+        # ne bloquent pas le pipeline, seules les vraies erreurs le font.
+        run: flutter analyze --no-fatal-infos
 
       - name: Run unit tests with coverage
         run: flutter test --coverage
