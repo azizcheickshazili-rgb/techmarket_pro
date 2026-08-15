@@ -1,0 +1,51 @@
+name: techmarket_pro
+description: "TechMarket Pro — application e-commerce Flutter connectée à une API REST réelle, avec authentification JWT, cache local, mode hors-ligne et architecture Clean."
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.3.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.6
+
+  # State management
+  flutter_riverpod: ^2.5.1
+  riverpod_annotation: ^2.3.5
+
+  # Networking
+  dio: ^5.4.3+1
+  connectivity_plus: ^6.0.3
+
+  # Local persistence / cache
+  hive: ^2.2.3
+  hive_flutter: ^1.1.0
+  flutter_secure_storage: ^9.2.2
+
+  # Utilities
+  equatable: ^2.0.5
+  fpdart: ^1.1.0
+  freezed_annotation: ^2.4.1
+  json_annotation: ^4.9.0
+  google_fonts: ^6.2.1
+  shimmer: ^3.0.0
+  cached_network_image: ^3.3.1
+  intl: ^0.19.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^4.0.0
+  build_runner: ^2.4.9
+  hive_generator: ^2.0.1
+  freezed: ^2.5.2
+  json_serializable: ^6.8.0
+  mocktail: ^1.0.3
+
+flutter:
+  uses-material-design: true
+  # Note : la police Space Grotesk est chargée dynamiquement via le
+  # package google_fonts (voir core/theme/app_theme.dart) — pas besoin
+  # de fichiers .ttf locaux, ce qui simplifie l'installation en Termux.
