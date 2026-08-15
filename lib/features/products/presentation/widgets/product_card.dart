@@ -64,7 +64,7 @@ class ProductCard extends StatelessWidget {
                           color: isFavorite ? AppColors.error : Colors.white,
                           size: 20,
                         ),
-                        style: IconButton.styleFrom(backgroundColor: Colors.black.withValues(alpha: 0.35)),
+                        style: IconButton.styleFrom(backgroundColor: Colors.black.withOpacity(0.35)),
                       ),
                     ),
                 ],

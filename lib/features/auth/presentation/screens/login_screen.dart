@@ -53,7 +53,7 @@ class _LoginScreenState extends ConsumerState<LoginScreen> {
                   width: 56,
                   height: 56,
                   decoration: BoxDecoration(
-                    color: AppColors.cyan.withValues(alpha: 0.12),
+                    color: AppColors.cyan.withOpacity(0.12),
                     borderRadius: BorderRadius.circular(16),
                   ),
                   child: const Icon(Icons.bolt_rounded, color: AppColors.cyan, size: 30),

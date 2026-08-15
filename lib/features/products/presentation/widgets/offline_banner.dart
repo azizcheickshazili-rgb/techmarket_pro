@@ -13,9 +13,9 @@ class OfflineBanner extends StatelessWidget {
       margin: const EdgeInsets.fromLTRB(20, 8, 20, 4),
       padding: const EdgeInsets.symmetric(horizontal: 14, vertical: 10),
       decoration: BoxDecoration(
-        color: AppColors.amber.withValues(alpha: 0.1),
+        color: AppColors.amber.withOpacity(0.1),
         borderRadius: BorderRadius.circular(12),
-        border: Border.all(color: AppColors.amber.withValues(alpha: 0.35)),
+        border: Border.all(color: AppColors.amber.withOpacity(0.35)),
       ),
       child: Row(
         children: [
@@ -24,7 +24,7 @@ class OfflineBanner extends StatelessWidget {
           Expanded(
             child: Text(
               'Hors-ligne — affichage des données en cache',
-              style: TextStyle(color: AppColors.amber.withValues(alpha: 0.95), fontSize: 12.5, fontWeight: FontWeight.w600),
+              style: TextStyle(color: AppColors.amber.withOpacity(0.95), fontSize: 12.5, fontWeight: FontWeight.w600),
             ),
           ),
         ],
