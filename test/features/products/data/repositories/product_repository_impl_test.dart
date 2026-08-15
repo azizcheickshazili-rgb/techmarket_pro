@@ -84,7 +84,6 @@ void main() {
 
         final result = await repository.getProducts();
 
-        expect(result, isA<Left<Failure, List<ProductModel>>>());
         result.match(
           (failure) => expect(failure, isA<NetworkFailure>()),
           (_) => fail('devait retourner un Left(NetworkFailure)'),

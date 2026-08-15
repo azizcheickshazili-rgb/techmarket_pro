@@ -47,7 +47,10 @@ void main() {
 
       final result = await repository.login(username: 'emilys', password: 'emilyspass');
 
-      expect(result, const Right<Failure, UserModel>(tUser));
+      result.match(
+        (failure) => fail('devait retourner Right(user), a retourné Left(${failure.message})'),
+        (user) => expect(user, tUser),
+      );
       verify(() => local.saveTokens(accessToken: 'access123', refreshToken: 'refresh123')).called(1);
     });
 
