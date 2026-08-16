@@ -35,7 +35,7 @@ class AppTheme {
           color: AppColors.textPrimary,
         ),
       ),
-      cardTheme: CardTheme(
+      cardTheme: CardThemeData(
         color: AppColors.navySurface,
         elevation: 0,
         shape: RoundedRectangleBorder(
