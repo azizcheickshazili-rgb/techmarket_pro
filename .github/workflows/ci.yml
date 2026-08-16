@@ -60,6 +60,13 @@ jobs:
       - name: Install dependencies
         run: flutter pub get
 
+      - name: Generate native platform projects
+        # Le dépôt ne contient que le code Dart (lib/, test/) — les
+        # dossiers natifs (android/, ios/...) sont générés ici à chaque
+        # run, car ils ne sont pas nécessaires en développement (Termux)
+        # et sont spécifiques à la machine de build.
+        run: flutter create --platforms=android --org com.techmarket.pro .
+
       - name: Build debug APK
         run: flutter build apk --debug
 
