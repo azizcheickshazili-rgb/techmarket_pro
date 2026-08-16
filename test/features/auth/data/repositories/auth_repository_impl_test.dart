@@ -29,6 +29,12 @@ void main() {
     lastName: 'Smith',
   );
 
+  setUpAll(() {
+    // Requis par mocktail dès qu'on utilise any() sur un paramètre de type
+    // non primitif (ici UserModel dans local.cacheUser(any())).
+    registerFallbackValue(tUser);
+  });
+
   setUp(() {
     remote = MockAuthRemoteDataSource();
     local = MockAuthLocalDataSource();
